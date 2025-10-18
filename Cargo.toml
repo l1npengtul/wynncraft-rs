@@ -1,0 +1,30 @@
+[package]
+name = "wynncraft-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+thiserror = "2.0"
+
+[dependencies.camino]
+version = "1.1"
+features = ["serde"]
+
+[dependencies.url]
+version = "2.5"
+features = ["serde"]
+
+[dependencies.chrono]
+version = "0.4"
+features = ["serde"]
+
+[dependencies.uuid]
+version = "1.17"
+features = ["serde"]
+
+[dependencies.serde]
+version = "1.0"
+features = ["derive"]
+
+[dev-dependencies]
+serde_json = "1.0"
